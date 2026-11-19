@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产出（订单数据与生成报告不入库）
+*.xlsx
+*.xls
+*.csv
+微信小店*.html
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
+*.log
