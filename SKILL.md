@@ -1,5 +1,10 @@
 ---
 name: wechat-store-gmv-html-report
+version: 1.0.0
+display_name: 微信小店GMV经营报告生成器
+display_name_en: WeChat Store GMV HTML Report Generator
+description_zh: 基于微信小店订单导出数据，生成口径合规、可复算的自包含可视化HTML经营分析报告。用户提到微信小店订单分析、GMV复盘、生成经营报告、HTML可视化报表、订单数据可视化时使用。不用于非微信小店订单格式、实时数据对接、无原始订单表的纯归因测算场景。
+description_en: Generates a compliant, recomputable self-contained HTML business analytics report from WeChat Store order exports. Use for WeChat Store order analysis, GMV review, business reports, HTML dashboards, and order-data visualization. Not for non-WeChat-Store formats, real-time data integration, or pure attribution without the raw order table.
 description: 基于微信小店订单导出数据，生成口径合规、可复算的自包含可视化HTML经营分析报告。用户提到微信小店订单分析、GMV复盘、生成经营报告、HTML可视化报表、订单数据可视化时使用。不用于非微信小店订单格式、实时数据对接、无原始订单表的纯归因测算场景。
 ---
 
